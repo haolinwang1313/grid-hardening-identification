@@ -1,0 +1,126 @@
+schema_version: 1
+datasets:
+  - id: "pglib_opf_case118_ieee_api_v23_07"
+    name: "pglib_opf_case118_ieee_api_v23_07.json"
+    path: "data/benchmarks/pglib_opf_case118_ieee_api_v23_07.json"
+    role: "public"
+    source: "PGLib-OPF v23.07"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 208017
+    sha256: "ad71af8dff94be3131cb955c8ce188d888fb2838bf7e9a4b66be7a6a95d77226"
+    description: "Typed benchmark input; see adjacent notice."
+    generation_script: null
+    notes: "Benchmark input."
+  - id: "pglib_opf_case24_ieee_rts_api_v23_07"
+    name: "pglib_opf_case24_ieee_rts_api_v23_07.json"
+    path: "data/benchmarks/pglib_opf_case24_ieee_rts_api_v23_07.json"
+    role: "public"
+    source: "PGLib-OPF v23.07"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 54055
+    sha256: "e91392631a15ca88307c5477c39e888eeacd489705cd9a8fb7d0c9bcc162353a"
+    description: "Typed benchmark input; see adjacent notice."
+    generation_script: null
+    notes: "Benchmark input."
+  - id: "pglib_opf_case24_ieee_rts_v23_07"
+    name: "pglib_opf_case24_ieee_rts_v23_07.json"
+    path: "data/benchmarks/pglib_opf_case24_ieee_rts_v23_07.json"
+    role: "public"
+    source: "PGLib-OPF v23.07"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 53863
+    sha256: "dab4bc55817bdaf67079518ca3fec6e9ca6c11f72e55a4f4426f8f0f44afbf7f"
+    description: "Typed benchmark input; see adjacent notice."
+    generation_script: null
+    notes: "Benchmark input."
+  - id: "dependence_c10"
+    name: "c10.csv"
+    path: "data/results/dependence/c10.csv"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 3635
+    sha256: "99fefd35e69a8cd40c318b8088be3e8a46c9e8673a9c8cf5684defe13232b704"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."
+    records: 15
+  - id: "dependence_lfs_margins"
+    name: "lfs_margins.csv"
+    path: "data/results/dependence/lfs_margins.csv"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 1042
+    sha256: "6471aa6aa5294e77d464946e27a295107c7648f92f5abb12194318295da62a78"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."
+    records: 10
+  - id: "ten_line_minimax"
+    name: "minimax.csv"
+    path: "data/results/ten_line/minimax.csv"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 678
+    sha256: "5040f216697eb2116017e3118dff7a4668f97ab2846f92abda795cb48b13aae8"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."
+    records: 9
+  - id: "ten_line_minimax_sets"
+    name: "minimax_sets.json"
+    path: "data/results/ten_line/minimax_sets.json"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 8973
+    sha256: "87349077ccce2aaa0b9dc442c8f144c5b9934389df69c3431f2e04b45aa2eb20"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."
+    records: 18
+  - id: "wind_candidates"
+    name: "candidates.json"
+    path: "data/results/wind/candidates.json"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 6837
+    sha256: "51a9f9c588af9039979b3bd804f673a0b38a35d171cc6450ed415cb7f5adc4ef"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."
+  - id: "wind_parameters"
+    name: "parameters.json"
+    path: "data/results/wind/parameters.json"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 1452
+    sha256: "70c86c76cc6306a69c519faa3daf16ba9cbe2a804010a115c6bb23e61433d2b1"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."
+  - id: "wind_summary"
+    name: "summary.json"
+    path: "data/results/wind/summary.json"
+    role: "derived"
+    source: "Transmission resilience planning study"
+    license: "CC-BY-4.0"
+    redistributable: true
+    size: 175009
+    sha256: "662ae952ff8e305df5211242a93308c4ea44f07bd1d3e67cd46dcbf1a189e82e"
+    description: "See data_dictionary.md for fields and units."
+    generation_script: null
+    notes: "Summary data; plan-level records follow after acceptance."

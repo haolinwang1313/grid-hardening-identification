@@ -1,0 +1,327 @@
+{
+  "selection": {
+    "kv": 138,
+    "count": 10,
+    "utilization_decimals": 12,
+    "remove_A_from_graph": false
+  },
+  "excluded_pairs": [
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      65,
+      68
+    ],
+    [
+      69,
+      75
+    ],
+    [
+      77,
+      80
+    ],
+    [
+      86,
+      87
+    ],
+    [
+      89,
+      92
+    ],
+    [
+      94,
+      100
+    ]
+  ],
+  "pool_circuits": 157,
+  "pool_pairs": 152,
+  "median_x": 0.097,
+  "A": [
+    {
+      "pair": [
+        89,
+        90
+      ],
+      "source_row": 139,
+      "asset_id": "ieee118_br139_89-90_c02",
+      "x": 0.0997,
+      "rating": 169.0,
+      "flow_mw": 161.45176511725046,
+      "utilization": 0.9553358882677542,
+      "ranking_utilization": 0.955335888268
+    },
+    {
+      "pair": [
+        23,
+        25
+      ],
+      "source_row": 31,
+      "asset_id": "ieee118_br031_23-25_c01",
+      "x": 0.08,
+      "rating": 186.0,
+      "flow_mw": -175.25789558667273,
+      "utilization": 0.9422467504659824,
+      "ranking_utilization": 0.942246750466
+    },
+    {
+      "pair": [
+        34,
+        37
+      ],
+      "source_row": 50,
+      "asset_id": "ieee118_br050_34-37_c01",
+      "x": 0.0094,
+      "rating": 159.0,
+      "flow_mw": -145.91555759060935,
+      "utilization": 0.9177079093749015,
+      "ranking_utilization": 0.917707909375
+    },
+    {
+      "pair": [
+        17,
+        18
+      ],
+      "source_row": 23,
+      "asset_id": "ieee118_br023_17-18_c01",
+      "x": 0.0505,
+      "rating": 167.0,
+      "flow_mw": 151.88102989127702,
+      "utilization": 0.9094672448579463,
+      "ranking_utilization": 0.909467244858
+    },
+    {
+      "pair": [
+        42,
+        49
+      ],
+      "source_row": 66,
+      "asset_id": "ieee118_br066_42-49_c01",
+      "x": 0.323,
+      "rating": 89.0,
+      "flow_mw": -77.05973709087134,
+      "utilization": 0.8658397425940599,
+      "ranking_utilization": 0.865839742594
+    },
+    {
+      "pair": [
+        54,
+        56
+      ],
+      "source_row": 78,
+      "asset_id": "ieee118_br078_54-56_c01",
+      "x": 0.00955,
+      "rating": 155.0,
+      "flow_mw": 133.3741580211658,
+      "utilization": 0.8604784388462311,
+      "ranking_utilization": 0.860478438846
+    },
+    {
+      "pair": [
+        110,
+        112
+      ],
+      "source_row": 177,
+      "asset_id": "ieee118_br177_110-112_c01",
+      "x": 0.064,
+      "rating": 135.0,
+      "flow_mw": 113.82,
+      "utilization": 0.843111111111111,
+      "ranking_utilization": 0.843111111111
+    },
+    {
+      "pair": [
+        103,
+        110
+      ],
+      "source_row": 174,
+      "asset_id": "ieee118_br174_103-110_c01",
+      "x": 0.1813,
+      "rating": 159.0,
+      "flow_mw": 127.57772708484359,
+      "utilization": 0.8023756420430415,
+      "ranking_utilization": 0.802375642043
+    },
+    {
+      "pair": [
+        31,
+        32
+      ],
+      "source_row": 42,
+      "asset_id": "ieee118_br042_31-32_c01",
+      "x": 0.0985,
+      "rating": 151.0,
+      "flow_mw": 120.93265765082167,
+      "utilization": 0.8008785274888852,
+      "ranking_utilization": 0.800878527489
+    },
+    {
+      "pair": [
+        37,
+        39
+      ],
+      "source_row": 52,
+      "asset_id": "ieee118_br052_37-39_c01",
+      "x": 0.106,
+      "rating": 151.0,
+      "flow_mw": 120.76126558286168,
+      "utilization": 0.7997434806812032,
+      "ranking_utilization": 0.799743480681
+    }
+  ],
+  "B": [
+    {
+      "pair": [
+        69,
+        77
+      ],
+      "source_row": 119,
+      "asset_id": "ieee118_br119_69-77_c01",
+      "x": 0.101,
+      "rating": 150.0,
+      "flow_mw": 80.23850142017216,
+      "utilization": 0.5349233428011477,
+      "ranking_utilization": 0.534923342801,
+      "betweenness": 1540.9094898565486
+    },
+    {
+      "pair": [
+        49,
+        69
+      ],
+      "source_row": 106,
+      "asset_id": "ieee118_br106_49-69_c01",
+      "x": 0.324,
+      "rating": 87.0,
+      "flow_mw": -3.035699512023284,
+      "utilization": 0.03489309783934809,
+      "ranking_utilization": 0.034893097839,
+      "betweenness": 1279.2598039215686
+    },
+    {
+      "pair": [
+        24,
+        70
+      ],
+      "source_row": 109,
+      "asset_id": "ieee118_br109_24-70_c01",
+      "x": 0.4115,
+      "rating": 72.0,
+      "flow_mw": 46.03427753136916,
+      "utilization": 0.6393649657134606,
+      "ranking_utilization": 0.639364965713,
+      "betweenness": 910.8035438417792
+    },
+    {
+      "pair": [
+        23,
+        24
+      ],
+      "source_row": 30,
+      "asset_id": "ieee118_br030_23-24_c01",
+      "x": 0.0492,
+      "rating": 158.0,
+      "flow_mw": 111.8704991696642,
+      "utilization": 0.7080411339852165,
+      "ranking_utilization": 0.708041133985,
+      "betweenness": 907.5788685171038
+    },
+    {
+      "pair": [
+        77,
+        82
+      ],
+      "source_row": 128,
+      "asset_id": "ieee118_br128_77-82_c01",
+      "x": 0.0853,
+      "rating": 141.0,
+      "flow_mw": -41.25682598531198,
+      "utilization": 0.2926016027327091,
+      "ranking_utilization": 0.292601602733,
+      "betweenness": 843.5763941940412
+    },
+    {
+      "pair": [
+        69,
+        70
+      ],
+      "source_row": 108,
+      "asset_id": "ieee118_br108_69-70_c01",
+      "x": 0.127,
+      "rating": 170.0,
+      "flow_mw": 106.69385561584441,
+      "utilization": 0.6276109153873201,
+      "ranking_utilization": 0.627610915387,
+      "betweenness": 747.0360792801969
+    },
+    {
+      "pair": [
+        80,
+        98
+      ],
+      "source_row": 152,
+      "asset_id": "ieee118_br152_80-98_c01",
+      "x": 0.108,
+      "rating": 176.0,
+      "flow_mw": -11.864250512626018,
+      "utilization": 0.0674105142762842,
+      "ranking_utilization": 0.067410514276,
+      "betweenness": 720.2623546388252
+    },
+    {
+      "pair": [
+        80,
+        99
+      ],
+      "source_row": 153,
+      "asset_id": "ieee118_br153_80-99_c01",
+      "x": 0.206,
+      "rating": 140.0,
+      "flow_mw": -35.42405115601695,
+      "utilization": 0.2530289368286925,
+      "ranking_utilization": 0.253028936829,
+      "betweenness": 720.2623546388252
+    },
+    {
+      "pair": [
+        82,
+        83
+      ],
+      "source_row": 129,
+      "asset_id": "ieee118_br129_82-83_c01",
+      "x": 0.03665,
+      "rating": 150.0,
+      "flow_mw": -92.46471116249255,
+      "utilization": 0.6164314077499503,
+      "ranking_utilization": 0.61643140775,
+      "betweenness": 670.8915202444614
+    },
+    {
+      "pair": [
+        98,
+        100
+      ],
+      "source_row": 158,
+      "asset_id": "ieee118_br158_98-100_c01",
+      "x": 0.179,
+      "rating": 160.0,
+      "flow_mw": -68.77425051262601,
+      "utilization": 0.42983906570391256,
+      "ranking_utilization": 0.429839065704,
+      "betweenness": 651.9290213054919
+    }
+  ]
+}

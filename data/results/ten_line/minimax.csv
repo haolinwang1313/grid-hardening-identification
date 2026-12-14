@@ -1,0 +1,10 @@
+system,block_index,block_label,operating_point_id,law_id,ba_cardinality,m_cardinality,intersection_cardinality,union_cardinality,jaccard_ratio,set_changed
+E3,1,RTS-24 / Stressed / BCS,api,BCS,9,9,9,9,1.0,0
+E3,2,RTS-24 / Stressed / FLM,api,FLM,45,9,9,45,0.2,1
+E3,3,RTS-24 / Stressed / LFS,api,LFS,9,9,9,9,1.0,0
+E3,4,RTS-24 / Base / BCS,base,BCS,45,1,1,45,0.022222222222222223,1
+E3,5,RTS-24 / Base / FLM,base,FLM,45,1,1,45,0.022222222222222223,1
+E3,6,RTS-24 / Base / LFS,base,LFS,1,1,1,1,1.0,0
+E4C,7,IEEE 118 / Stressed / BCS,ieee118_api,BCS,1,1,0,2,0.0,1
+E4C,8,IEEE 118 / Stressed / FLM,ieee118_api,FLM,1,1,1,1,1.0,0
+E4C,9,IEEE 118 / Stressed / LFS,ieee118_api,LFS,1,1,0,2,0.0,1

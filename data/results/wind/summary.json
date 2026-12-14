@@ -1,0 +1,4977 @@
+{
+  "q_sha256": {
+    "A": "d7bd167aecb744198ea03917d1d61b0000524fae8e9a9e47516a5208f7ca5e37",
+    "B": "a8bd83432497ab862c14093b985bf433d13eb528ff1a40295e2c6bf47f8824ac"
+  },
+  "panels": {
+    "A": {
+      "by_truth": {
+        "physical": {
+          "pooled": {
+            "n": 180,
+            "mae_D1": 0.0901536113094848,
+            "mae_band": 0.03275964593731276,
+            "improvement_mw": 0.05739396537217204,
+            "remaining_gap_mw": 1.1684097960918398,
+            "R_est": 0.6366241411577684,
+            "R_cert": 0.1350734609750008,
+            "D1_error_sum": 16.227650035707263,
+            "gap_sum": 243.15794903647003,
+            "H2": true,
+            "zero_truth": 0
+          },
+          "improved": 4,
+          "H1": true,
+          "arms": {
+            "main": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": 0.014818152483638158,
+                      "sign": 1,
+                      "abs_error_mw": 0.014818152483638158,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": 0.0030354127398553032,
+                      "sign": 1,
+                      "abs_error_mw": 0.0030354127398553032,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": 0.11385138162930275,
+                      "sign": 1,
+                      "abs_error_mw": 0.11385138162930275,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": 0.08772434799058715,
+                      "sign": 1,
+                      "abs_error_mw": 0.08772434799058715,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": 0.014818152483638158,
+                      "sign": 1,
+                      "abs_error_mw": 0.014818152483638158,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": 0.0030354127398553032,
+                      "sign": 1,
+                      "abs_error_mw": 0.0030354127398553032,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": 0.11385138162930275,
+                      "sign": 1,
+                      "abs_error_mw": 0.11385138162930275,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": 0.08772434799058715,
+                      "sign": 1,
+                      "abs_error_mw": 0.08772434799058715,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1139796489218172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 14,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 8,
+                        "SCW": 8
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 8,
+                        "achieving": 8,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.2279592978436344,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1139796489218172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 14,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 8,
+                        "SCW": 8
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 8,
+                        "achieving": 8,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.2279592978436344,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.5993406343497876,
+                      "counts": {
+                        "true": 24,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 9,
+                        "achieving": 7,
+                        "not_achieving": 2
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.198681268699575,
+                      "counts": {
+                        "true": 12,
+                        "SC": 9,
+                        "SCW": 10
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 2
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.5993406343497876,
+                      "counts": {
+                        "true": 26,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 9,
+                        "achieving": 9,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.198681268699575,
+                      "counts": {
+                        "true": 12,
+                        "SC": 9,
+                        "SCW": 10
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 2
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 94,
+                    "SC": 62,
+                    "SCW": 62
+                  },
+                  "missed": {
+                    "SC": 32,
+                    "SCW": 32
+                  },
+                  "band_uncertified": {
+                    "total": 34,
+                    "achieving": 32,
+                    "not_achieving": 2
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 44,
+                    "SC": 36,
+                    "SCW": 38
+                  },
+                  "missed": {
+                    "SC": 8,
+                    "SCW": 6
+                  },
+                  "band_uncertified": {
+                    "total": 6,
+                    "achieving": 6,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail5": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.050374319306033755,
+                      "sign": 1,
+                      "abs_error_mw": 0.050374319306033755,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.035246279878570874,
+                      "sign": 1,
+                      "abs_error_mw": 0.035246279878570874,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": 0.12263588546785087,
+                      "sign": 1,
+                      "abs_error_mw": 0.12263588546785087,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": 0.10584428647649702,
+                      "sign": 1,
+                      "abs_error_mw": 0.10584428647649702,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.050374319306033755,
+                      "sign": 1,
+                      "abs_error_mw": 0.050374319306033755,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.035246279878570874,
+                      "sign": 1,
+                      "abs_error_mw": 0.035246279878570874,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": 0.12263588546785087,
+                      "sign": 1,
+                      "abs_error_mw": 0.12263588546785087,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": 0.10584428647649702,
+                      "sign": 1,
+                      "abs_error_mw": 0.10584428647649702,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2598137216349388,
+                      "counts": {
+                        "true": 20,
+                        "SC": 13,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 6
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 6,
+                        "achieving": 6,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.5196274432698775,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2598137216349388,
+                      "counts": {
+                        "true": 20,
+                        "SC": 13,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 6
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 6,
+                        "achieving": 6,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.5196274432698775,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.096416401728172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.192832803456344,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.096416401728172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.192832803456344,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 84,
+                    "SC": 60,
+                    "SCW": 62
+                  },
+                  "missed": {
+                    "SC": 24,
+                    "SCW": 22
+                  },
+                  "band_uncertified": {
+                    "total": 22,
+                    "achieving": 22,
+                    "not_achieving": 0
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 42,
+                    "SC": 36,
+                    "SCW": 36
+                  },
+                  "missed": {
+                    "SC": 6,
+                    "SCW": 6
+                  },
+                  "band_uncertified": {
+                    "total": 6,
+                    "achieving": 6,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail33": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.13593838629125798,
+                      "sign": 1,
+                      "abs_error_mw": 0.13593838629125798,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.11228749055438669,
+                      "sign": 1,
+                      "abs_error_mw": 0.11228749055438669,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 96,
+                      "delta": 6.91317908353902,
+                      "bias_mw": 1.452874467955212,
+                      "sign": 1,
+                      "abs_error_mw": 1.452874467955212,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": false
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 96,
+                      "delta": 6.91317908353902,
+                      "bias_mw": 1.212038703642179,
+                      "sign": 1,
+                      "abs_error_mw": 1.212038703642179,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": false
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.13593838629125798,
+                      "sign": 1,
+                      "abs_error_mw": 0.13593838629125798,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.11228749055438669,
+                      "sign": 1,
+                      "abs_error_mw": 0.11228749055438669,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 6.91317908353902,
+                      "bias_mw": -0.11459170686988784,
+                      "sign": -1,
+                      "abs_error_mw": 0.11459170686988784,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 6.91317908353902,
+                      "bias_mw": -0.06162358055506445,
+                      "sign": -1,
+                      "abs_error_mw": 0.06162358055506445,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.086206800342627,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 4,
+                        "achieving": 4,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.172413600685254,
+                      "counts": {
+                        "true": 9,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.086206800342627,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 4,
+                        "not_achieving": 1
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.172413600685254,
+                      "counts": {
+                        "true": 9,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 6.91317908353902,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 12
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 3
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 13.82635816707804,
+                      "counts": {
+                        "true": 5,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.1804123711340204,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 3
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 6.91317908353902,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 12
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 3
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 13.82635816707804,
+                      "counts": {
+                        "true": 5,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.1804123711340204,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 3
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 60,
+                    "SC": 44,
+                    "SCW": 46
+                  },
+                  "missed": {
+                    "SC": 16,
+                    "SCW": 14
+                  },
+                  "band_uncertified": {
+                    "total": 15,
+                    "achieving": 14,
+                    "not_achieving": 1
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 28,
+                    "SC": 12,
+                    "SCW": 12
+                  },
+                  "missed": {
+                    "SC": 16,
+                    "SCW": 16
+                  },
+                  "band_uncertified": {
+                    "total": 16,
+                    "achieving": 16,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            }
+          },
+          "relative_only": true,
+          "H2_cells": 4,
+          "H2": true,
+          "undefined": {
+            "R_est": 0,
+            "R_cert": 0
+          }
+        },
+        "shared": {
+          "pooled": {
+            "n": 180,
+            "mae_D1": 0.11760133149591842,
+            "mae_band": 0.06225619439196987,
+            "improvement_mw": 0.055345137103948554,
+            "remaining_gap_mw": 1.1610943867468275,
+            "R_est": 0.47061658571331233,
+            "R_cert": 0.13580890719627278,
+            "D1_error_sum": 21.168239669265315,
+            "gap_sum": 241.84117535436783,
+            "H2": true,
+            "zero_truth": 0
+          },
+          "improved": 4,
+          "H1": true,
+          "arms": {
+            "main": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": -0.005031481085716827,
+                      "sign": -1,
+                      "abs_error_mw": 0.005031481085716827,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": -0.022032018312071244,
+                      "sign": -1,
+                      "abs_error_mw": 0.022032018312071244,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": -0.27965304505825017,
+                      "sign": -1,
+                      "abs_error_mw": 0.27965304505825017,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": -0.38403785552325687,
+                      "sign": -1,
+                      "abs_error_mw": 0.38403785552325687,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": -0.005031481085716827,
+                      "sign": -1,
+                      "abs_error_mw": 0.005031481085716827,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.1139796489218172,
+                      "bias_mw": -0.022032018312071244,
+                      "sign": -1,
+                      "abs_error_mw": 0.022032018312071244,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": -0.27965304505825017,
+                      "sign": -1,
+                      "abs_error_mw": 0.27965304505825017,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 3.5993406343497876,
+                      "bias_mw": -0.38403785552325687,
+                      "sign": -1,
+                      "abs_error_mw": 0.38403785552325687,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1139796489218172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 14,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 8,
+                        "SCW": 8
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 8,
+                        "achieving": 8,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.2279592978436344,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1139796489218172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 14,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 8,
+                        "SCW": 8
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 8,
+                        "achieving": 8,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.2279592978436344,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.5993406343497876,
+                      "counts": {
+                        "true": 24,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 9,
+                        "achieving": 7,
+                        "not_achieving": 2
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.198681268699575,
+                      "counts": {
+                        "true": 12,
+                        "SC": 9,
+                        "SCW": 10
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 2
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.5993406343497876,
+                      "counts": {
+                        "true": 26,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 9,
+                        "achieving": 9,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.198681268699575,
+                      "counts": {
+                        "true": 12,
+                        "SC": 9,
+                        "SCW": 10
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 2
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 94,
+                    "SC": 62,
+                    "SCW": 62
+                  },
+                  "missed": {
+                    "SC": 32,
+                    "SCW": 32
+                  },
+                  "band_uncertified": {
+                    "total": 34,
+                    "achieving": 32,
+                    "not_achieving": 2
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 44,
+                    "SC": 36,
+                    "SCW": 38
+                  },
+                  "missed": {
+                    "SC": 8,
+                    "SCW": 6
+                  },
+                  "band_uncertified": {
+                    "total": 6,
+                    "achieving": 6,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail5": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.025772098031349167,
+                      "sign": 1,
+                      "abs_error_mw": 0.025772098031349167,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.003140554837520959,
+                      "sign": 1,
+                      "abs_error_mw": 0.003140554837520959,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": -0.3009937140747567,
+                      "sign": -1,
+                      "abs_error_mw": 0.3009937140747567,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": -0.4145594773850796,
+                      "sign": -1,
+                      "abs_error_mw": 0.4145594773850796,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.025772098031349167,
+                      "sign": 1,
+                      "abs_error_mw": 0.025772098031349167,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 1.2598137216349388,
+                      "bias_mw": 0.003140554837520959,
+                      "sign": 1,
+                      "abs_error_mw": 0.003140554837520959,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": -0.3009937140747567,
+                      "sign": -1,
+                      "abs_error_mw": 0.3009937140747567,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 4.096416401728172,
+                      "bias_mw": -0.4145594773850796,
+                      "sign": -1,
+                      "abs_error_mw": 0.4145594773850796,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2598137216349388,
+                      "counts": {
+                        "true": 20,
+                        "SC": 13,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 6
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 6,
+                        "achieving": 6,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.5196274432698775,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2598137216349388,
+                      "counts": {
+                        "true": 20,
+                        "SC": 13,
+                        "SCW": 14
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 6
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 6,
+                        "achieving": 6,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.5196274432698775,
+                      "counts": {
+                        "true": 10,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.096416401728172,
+                      "counts": {
+                        "true": 21,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 4,
+                        "not_achieving": 1
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.192832803456344,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.096416401728172,
+                      "counts": {
+                        "true": 22,
+                        "SC": 17,
+                        "SCW": 17
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.192832803456344,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 83,
+                    "SC": 60,
+                    "SCW": 62
+                  },
+                  "missed": {
+                    "SC": 23,
+                    "SCW": 21
+                  },
+                  "band_uncertified": {
+                    "total": 22,
+                    "achieving": 21,
+                    "not_achieving": 1
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 42,
+                    "SC": 36,
+                    "SCW": 36
+                  },
+                  "missed": {
+                    "SC": 6,
+                    "SCW": 6
+                  },
+                  "band_uncertified": {
+                    "total": 6,
+                    "achieving": 6,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail33": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.08440483468645432,
+                      "sign": 1,
+                      "abs_error_mw": 0.08440483468645432,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.04239151609002967,
+                      "sign": 1,
+                      "abs_error_mw": 0.04239151609002967,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 96,
+                      "delta": 6.91317908353902,
+                      "bias_mw": 1.5507343717886641,
+                      "sign": 1,
+                      "abs_error_mw": 1.5507343717886641,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": false
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 96,
+                      "delta": 6.91317908353902,
+                      "bias_mw": 1.350767125129284,
+                      "sign": 1,
+                      "abs_error_mw": 1.350767125129284,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": false
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.08440483468645432,
+                      "sign": 1,
+                      "abs_error_mw": 0.08440483468645432,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 2.086206800342627,
+                      "bias_mw": 0.04239151609002967,
+                      "sign": 1,
+                      "abs_error_mw": 0.04239151609002967,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 65,
+                      "delta": 6.91317908353902,
+                      "bias_mw": -0.7089306192578917,
+                      "sign": -1,
+                      "abs_error_mw": 0.7089306192578917,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 65,
+                      "delta": 6.91317908353902,
+                      "bias_mw": -0.8220464536172081,
+                      "sign": -1,
+                      "abs_error_mw": 0.8220464536172081,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.086206800342627,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 4,
+                        "achieving": 4,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.172413600685254,
+                      "counts": {
+                        "true": 9,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.086206800342627,
+                      "counts": {
+                        "true": 16,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.172413600685254,
+                      "counts": {
+                        "true": 9,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 6.91317908353902,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 12
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 3
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 13.82635816707804,
+                      "counts": {
+                        "true": 5,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.1804123711340204,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 3
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 6.91317908353902,
+                      "counts": {
+                        "true": 15,
+                        "SC": 11,
+                        "SCW": 12
+                      },
+                      "min_cost": {
+                        "true": 1.5206185567010309,
+                        "SC": 1.5206185567010309,
+                        "SCW": 1.5206185567010309
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 3
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 13.82635816707804,
+                      "counts": {
+                        "true": 5,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.1804123711340204,
+                        "SC": 3.1804123711340204,
+                        "SCW": 3.1804123711340204
+                      },
+                      "missed": {
+                        "SC": 3,
+                        "SCW": 3
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 3,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 61,
+                    "SC": 44,
+                    "SCW": 46
+                  },
+                  "missed": {
+                    "SC": 17,
+                    "SCW": 15
+                  },
+                  "band_uncertified": {
+                    "total": 15,
+                    "achieving": 15,
+                    "not_achieving": 0
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 28,
+                    "SC": 12,
+                    "SCW": 12
+                  },
+                  "missed": {
+                    "SC": 16,
+                    "SCW": 16
+                  },
+                  "band_uncertified": {
+                    "total": 16,
+                    "achieving": 16,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            }
+          },
+          "relative_only": true,
+          "H2_cells": 4,
+          "H2": true,
+          "undefined": {
+            "R_est": 0,
+            "R_cert": 0
+          }
+        }
+      },
+      "H3": true,
+      "stress_failures": [
+        {
+          "arm": "main",
+          "scale": 0.5,
+          "lines": {
+            "S4": [
+              {
+                "rank": 1,
+                "target": 0.017923797984095782,
+                "maximum": 0.01766910255961973
+              },
+              {
+                "rank": 4,
+                "target": 0.026646846795784412,
+                "maximum": 0.024164782251558187
+              },
+              {
+                "rank": 5,
+                "target": 0.03913112526418313,
+                "maximum": 0.03646108342979814
+              },
+              {
+                "rank": 6,
+                "target": 0.025933934804462815,
+                "maximum": 0.024859840457195144
+              },
+              {
+                "rank": 10,
+                "target": 0.02082848423708812,
+                "maximum": 0.020221884199952002
+              }
+            ]
+          }
+        },
+        {
+          "arm": "main",
+          "scale": 1.0,
+          "lines": {
+            "S4": [
+              {
+                "rank": 2,
+                "target": 0.0848714403629975,
+                "maximum": 0.07901425347430413
+              },
+              {
+                "rank": 10,
+                "target": 0.08842824795227039,
+                "maximum": 0.08744833774887034
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "B": {
+      "by_truth": {
+        "physical": {
+          "pooled": {
+            "n": 180,
+            "mae_D1": 0.16818755851122735,
+            "mae_band": 0.07106598144288531,
+            "improvement_mw": 0.09712157706834203,
+            "remaining_gap_mw": 1.689384987490058,
+            "R_est": 0.5774599377507385,
+            "R_cert": 0.10489241242159017,
+            "D1_error_sum": 30.273760532020923,
+            "gap_sum": 339.7237404398303,
+            "H2": true,
+            "zero_truth": 0
+          },
+          "improved": 4,
+          "H1": true,
+          "arms": {
+            "main": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.18773099875319765,
+                      "sign": 1,
+                      "abs_error_mw": 0.18773099875319765,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.133449830181549,
+                      "sign": 1,
+                      "abs_error_mw": 0.133449830181549,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 0.5629574223424143,
+                      "sign": 1,
+                      "abs_error_mw": 0.5629574223424143,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 0.4274503950243158,
+                      "sign": 1,
+                      "abs_error_mw": 0.4274503950243158,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.07432841715515792,
+                      "sign": 1,
+                      "abs_error_mw": 0.07432841715515792,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.0487655374108229,
+                      "sign": 1,
+                      "abs_error_mw": 0.0487655374108229,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 0.49085516287977526,
+                      "sign": 1,
+                      "abs_error_mw": 0.49085516287977526,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 0.3571390258073279,
+                      "sign": 1,
+                      "abs_error_mw": 0.3571390258073279,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1086100023873264,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.217220004774653,
+                      "counts": {
+                        "true": 9,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1086100023873264,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.217220004774653,
+                      "counts": {
+                        "true": 9,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.8986750272709516,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 0,
+                        "not_achieving": 1
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.797350054541903,
+                      "counts": {
+                        "true": 11,
+                        "SC": 6,
+                        "SCW": 6
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.8986750272709516,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 0,
+                        "not_achieving": 1
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.797350054541903,
+                      "counts": {
+                        "true": 11,
+                        "SC": 6,
+                        "SCW": 6
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 44,
+                    "SC": 44,
+                    "SCW": 44
+                  },
+                  "missed": {
+                    "SC": 0,
+                    "SCW": 0
+                  },
+                  "band_uncertified": {
+                    "total": 2,
+                    "achieving": 0,
+                    "not_achieving": 2
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 40,
+                    "SC": 26,
+                    "SCW": 26
+                  },
+                  "missed": {
+                    "SC": 14,
+                    "SCW": 14
+                  },
+                  "band_uncertified": {
+                    "total": 14,
+                    "achieving": 14,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail5": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.26537369849641124,
+                      "sign": 1,
+                      "abs_error_mw": 0.26537369849641124,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.200017038701791,
+                      "sign": 1,
+                      "abs_error_mw": 0.200017038701791,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 0.7184929091412044,
+                      "sign": 1,
+                      "abs_error_mw": 0.7184929091412044,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 0.5550614159714513,
+                      "sign": 1,
+                      "abs_error_mw": 0.5550614159714513,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.13328278626344314,
+                      "sign": 1,
+                      "abs_error_mw": 0.13328278626344314,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.10096615966266498,
+                      "sign": 1,
+                      "abs_error_mw": 0.10096615966266498,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 0.7861254921632792,
+                      "sign": 1,
+                      "abs_error_mw": 0.7861254921632792,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 0.605374919397903,
+                      "sign": 1,
+                      "abs_error_mw": 0.605374919397903,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2906398754463375,
+                      "counts": {
+                        "true": 11,
+                        "SC": 10,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 0
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.581279750892675,
+                      "counts": {
+                        "true": 7,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2906398754463375,
+                      "counts": {
+                        "true": 11,
+                        "SC": 10,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 0
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.581279750892675,
+                      "counts": {
+                        "true": 7,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.421820674301311,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.843641348602622,
+                      "counts": {
+                        "true": 11,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 7,
+                        "achieving": 7,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.421820674301311,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.843641348602622,
+                      "counts": {
+                        "true": 11,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 7,
+                        "achieving": 7,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 44,
+                    "SC": 42,
+                    "SCW": 44
+                  },
+                  "missed": {
+                    "SC": 2,
+                    "SCW": 0
+                  },
+                  "band_uncertified": {
+                    "total": 0,
+                    "achieving": 0,
+                    "not_achieving": 0
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 36,
+                    "SC": 22,
+                    "SCW": 22
+                  },
+                  "missed": {
+                    "SC": 14,
+                    "SCW": 14
+                  },
+                  "band_uncertified": {
+                    "total": 14,
+                    "achieving": 14,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail33": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.5488413747862211,
+                      "sign": 1,
+                      "abs_error_mw": 0.5488413747862211,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.4314546832625723,
+                      "sign": 1,
+                      "abs_error_mw": 0.4314546832625723,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 1.5534203586762203,
+                      "sign": 1,
+                      "abs_error_mw": 1.5534203586762203,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 1.236840512029275,
+                      "sign": 1,
+                      "abs_error_mw": 1.236840512029275,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.3255098325161896,
+                      "sign": 1,
+                      "abs_error_mw": 0.3255098325161896,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.26949131355256384,
+                      "sign": 1,
+                      "abs_error_mw": 0.26949131355256384,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 1.5534203586762203,
+                      "sign": 1,
+                      "abs_error_mw": 1.5534203586762203,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 1.236840512029275,
+                      "sign": 1,
+                      "abs_error_mw": 1.236840512029275,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.3221424894474034,
+                      "counts": {
+                        "true": 11,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 4,
+                        "achieving": 4,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.644284978894807,
+                      "counts": {
+                        "true": 6,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 2.3092783505154637,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.3221424894474034,
+                      "counts": {
+                        "true": 11,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 4,
+                        "achieving": 4,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.644284978894807,
+                      "counts": {
+                        "true": 6,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 2.3092783505154637,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 2,
+                        "not_achieving": 1
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 7.386312674140015,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 10
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 1
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 14.77262534828003,
+                      "counts": {
+                        "true": 3,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.5484536082474225,
+                        "SC": 3.5484536082474225,
+                        "SCW": 3.5484536082474225
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 7.386312674140015,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 14.77262534828003,
+                      "counts": {
+                        "true": 3,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.5484536082474225,
+                        "SC": 3.5484536082474225,
+                        "SCW": 3.5484536082474225
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 1,
+                  "counts": {
+                    "true": 44,
+                    "SC": 32,
+                    "SCW": 33
+                  },
+                  "missed": {
+                    "SC": 12,
+                    "SCW": 11
+                  },
+                  "band_uncertified": {
+                    "total": 11,
+                    "achieving": 11,
+                    "not_achieving": 0
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 18,
+                    "SC": 12,
+                    "SCW": 12
+                  },
+                  "missed": {
+                    "SC": 6,
+                    "SCW": 6
+                  },
+                  "band_uncertified": {
+                    "total": 7,
+                    "achieving": 6,
+                    "not_achieving": 1
+                  }
+                }
+              }
+            }
+          },
+          "relative_only": true,
+          "H2_cells": 4,
+          "H2": true,
+          "undefined": {
+            "R_est": 0,
+            "R_cert": 0
+          }
+        },
+        "shared": {
+          "pooled": {
+            "n": 180,
+            "mae_D1": 0.20149575391231192,
+            "mae_band": 0.10703513272828323,
+            "improvement_mw": 0.0944606211840287,
+            "remaining_gap_mw": 1.6787076349987782,
+            "R_est": 0.46879708058332886,
+            "R_cert": 0.10548919780537218,
+            "D1_error_sum": 36.26923570421614,
+            "gap_sum": 337.8018169914,
+            "H2": true,
+            "zero_truth": 0
+          },
+          "improved": 4,
+          "H1": true,
+          "arms": {
+            "main": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.21465539510989817,
+                      "sign": 1,
+                      "abs_error_mw": 0.21465539510989817,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.16358393620973555,
+                      "sign": 1,
+                      "abs_error_mw": 0.16358393620973555,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 0.81897662946335,
+                      "sign": 1,
+                      "abs_error_mw": 0.81897662946335,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 0.7209943286872793,
+                      "sign": 1,
+                      "abs_error_mw": 0.7209943286872793,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.14997494676348744,
+                      "sign": 1,
+                      "abs_error_mw": 0.14997494676348744,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 1.1086100023873264,
+                      "bias_mw": 0.14340009368083262,
+                      "sign": 1,
+                      "abs_error_mw": 0.14340009368083262,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 1.1152959427676414,
+                      "sign": 1,
+                      "abs_error_mw": 1.1152959427676414,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 3.8986750272709516,
+                      "bias_mw": 1.1074398406749495,
+                      "sign": 1,
+                      "abs_error_mw": 1.1074398406749495,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1086100023873264,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.217220004774653,
+                      "counts": {
+                        "true": 9,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.1086100023873264,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.217220004774653,
+                      "counts": {
+                        "true": 9,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.8986750272709516,
+                      "counts": {
+                        "true": 12,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 0,
+                        "not_achieving": 1
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.797350054541903,
+                      "counts": {
+                        "true": 11,
+                        "SC": 6,
+                        "SCW": 6
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 3.8986750272709516,
+                      "counts": {
+                        "true": 13,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 7.797350054541903,
+                      "counts": {
+                        "true": 11,
+                        "SC": 6,
+                        "SCW": 6
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 5,
+                        "SCW": 5
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 5,
+                        "achieving": 5,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 47,
+                    "SC": 44,
+                    "SCW": 44
+                  },
+                  "missed": {
+                    "SC": 3,
+                    "SCW": 3
+                  },
+                  "band_uncertified": {
+                    "total": 2,
+                    "achieving": 1,
+                    "not_achieving": 1
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 40,
+                    "SC": 26,
+                    "SCW": 26
+                  },
+                  "missed": {
+                    "SC": 14,
+                    "SCW": 14
+                  },
+                  "band_uncertified": {
+                    "total": 14,
+                    "achieving": 14,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail5": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.2973927191228789,
+                      "sign": 1,
+                      "abs_error_mw": 0.2973927191228789,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.23645304266126743,
+                      "sign": 1,
+                      "abs_error_mw": 0.23645304266126743,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 0.9983677500351789,
+                      "sign": 1,
+                      "abs_error_mw": 0.9983677500351789,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 0.8933213852789912,
+                      "sign": 1,
+                      "abs_error_mw": 0.8933213852789912,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.2101477197674262,
+                      "sign": 1,
+                      "abs_error_mw": 0.2101477197674262,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 1.2906398754463375,
+                      "bias_mw": 0.19902642388997993,
+                      "sign": 1,
+                      "abs_error_mw": 0.19902642388997993,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 1.4371396372804668,
+                      "sign": 1,
+                      "abs_error_mw": 1.4371396372804668,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 4.421820674301311,
+                      "bias_mw": 1.4075402026737294,
+                      "sign": 1,
+                      "abs_error_mw": 1.4075402026737294,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2906398754463375,
+                      "counts": {
+                        "true": 11,
+                        "SC": 10,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 0
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.581279750892675,
+                      "counts": {
+                        "true": 7,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 1.2906398754463375,
+                      "counts": {
+                        "true": 11,
+                        "SC": 10,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 0
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 2.581279750892675,
+                      "counts": {
+                        "true": 7,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 2.0412371134020617,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.421820674301311,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.843641348602622,
+                      "counts": {
+                        "true": 11,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 7,
+                        "achieving": 7,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 4.421820674301311,
+                      "counts": {
+                        "true": 11,
+                        "SC": 11,
+                        "SCW": 11
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 0,
+                        "SCW": 0
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 0,
+                        "achieving": 0,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 8.843641348602622,
+                      "counts": {
+                        "true": 11,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 7,
+                        "achieving": 7,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 2,
+                  "counts": {
+                    "true": 44,
+                    "SC": 42,
+                    "SCW": 44
+                  },
+                  "missed": {
+                    "SC": 2,
+                    "SCW": 0
+                  },
+                  "band_uncertified": {
+                    "total": 0,
+                    "achieving": 0,
+                    "not_achieving": 0
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 36,
+                    "SC": 22,
+                    "SCW": 22
+                  },
+                  "missed": {
+                    "SC": 14,
+                    "SCW": 14
+                  },
+                  "band_uncertified": {
+                    "total": 14,
+                    "achieving": 14,
+                    "not_achieving": 0
+                  }
+                }
+              }
+            },
+            "tail33": {
+              "H3": {
+                "pairs": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 528,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.6097299329404677,
+                      "sign": 1,
+                      "abs_error_mw": 0.6097299329404677,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 528,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.5011219226190953,
+                      "sign": 1,
+                      "abs_error_mw": 0.5011219226190953,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 2.355016906759694,
+                      "sign": 1,
+                      "abs_error_mw": 2.355016906759694,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 2.2848546764823503,
+                      "sign": 1,
+                      "abs_error_mw": 2.2848546764823503,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                },
+                "budget": {
+                  "cells": [
+                    {
+                      "scale": 0.5,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.40927905476167314,
+                      "sign": 1,
+                      "abs_error_mw": 0.40927905476167314,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 0.5,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 2.3221424894474034,
+                      "bias_mw": 0.383915792102429,
+                      "sign": 1,
+                      "abs_error_mw": 0.383915792102429,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S1",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 2.355016906759694,
+                      "sign": 1,
+                      "abs_error_mw": 2.355016906759694,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    },
+                    {
+                      "scale": 1.0,
+                      "shape": "S2",
+                      "mask": 80,
+                      "delta": 7.386312674140015,
+                      "bias_mw": 2.2848546764823503,
+                      "sign": 1,
+                      "abs_error_mw": 2.2848546764823503,
+                      "over": false,
+                      "under": false,
+                      "D1_in_SCW": true
+                    }
+                  ],
+                  "over": 0,
+                  "under": 0
+                }
+              },
+              "H4": {
+                "cells": [
+                  {
+                    "scale": 0.5,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.3221424894474034,
+                      "counts": {
+                        "true": 11,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 4,
+                        "achieving": 4,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.644284978894807,
+                      "counts": {
+                        "true": 6,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 2.3092783505154637,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 0.5,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 2.3221424894474034,
+                      "counts": {
+                        "true": 11,
+                        "SC": 7,
+                        "SCW": 7
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 2.0412371134020617,
+                        "SCW": 2.0412371134020617
+                      },
+                      "missed": {
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 4,
+                        "achieving": 4,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 4.644284978894807,
+                      "counts": {
+                        "true": 6,
+                        "SC": 4,
+                        "SCW": 4
+                      },
+                      "min_cost": {
+                        "true": 2.3092783505154637,
+                        "SC": 2.3092783505154637,
+                        "SCW": 2.3092783505154637
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 3,
+                        "achieving": 2,
+                        "not_achieving": 1
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S1",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 7.386312674140015,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 10
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 1
+                      },
+                      "new": 1,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 14.77262534828003,
+                      "counts": {
+                        "true": 3,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.5484536082474225,
+                        "SC": 3.5484536082474225,
+                        "SCW": 3.5484536082474225
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  },
+                  {
+                    "scale": 1.0,
+                    "shape": "S2",
+                    "tau1": {
+                      "fraction": 0.05,
+                      "tau": 7.386312674140015,
+                      "counts": {
+                        "true": 11,
+                        "SC": 9,
+                        "SCW": 9
+                      },
+                      "min_cost": {
+                        "true": 1.5072164948453608,
+                        "SC": 1.5072164948453608,
+                        "SCW": 1.5072164948453608
+                      },
+                      "missed": {
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 2,
+                        "achieving": 2,
+                        "not_achieving": 0
+                      }
+                    },
+                    "tau2": {
+                      "fraction": 0.1,
+                      "tau": 14.77262534828003,
+                      "counts": {
+                        "true": 3,
+                        "SC": 2,
+                        "SCW": 2
+                      },
+                      "min_cost": {
+                        "true": 3.5484536082474225,
+                        "SC": 3.5484536082474225,
+                        "SCW": 3.5484536082474225
+                      },
+                      "missed": {
+                        "SC": 1,
+                        "SCW": 1
+                      },
+                      "new": 0,
+                      "no_true_plan": false,
+                      "true_but_no_SC": false,
+                      "true_but_no_SCW": false,
+                      "band_uncertified": {
+                        "total": 1,
+                        "achieving": 1,
+                        "not_achieving": 0
+                      }
+                    },
+                    "overlap": false
+                  }
+                ],
+                "overlaps": 0,
+                "tau1": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 1,
+                  "counts": {
+                    "true": 44,
+                    "SC": 32,
+                    "SCW": 33
+                  },
+                  "missed": {
+                    "SC": 12,
+                    "SCW": 11
+                  },
+                  "band_uncertified": {
+                    "total": 11,
+                    "achieving": 11,
+                    "not_achieving": 0
+                  }
+                },
+                "tau2": {
+                  "no_true_plan": 0,
+                  "true_but_no_SC": 0,
+                  "true_but_no_SCW": 0,
+                  "new": 0,
+                  "counts": {
+                    "true": 18,
+                    "SC": 12,
+                    "SCW": 12
+                  },
+                  "missed": {
+                    "SC": 6,
+                    "SCW": 6
+                  },
+                  "band_uncertified": {
+                    "total": 7,
+                    "achieving": 6,
+                    "not_achieving": 1
+                  }
+                }
+              }
+            }
+          },
+          "relative_only": true,
+          "H2_cells": 4,
+          "H2": true,
+          "undefined": {
+            "R_est": 0,
+            "R_cert": 0
+          }
+        }
+      },
+      "H3": true,
+      "stress_failures": [
+        {
+          "arm": "main",
+          "scale": 0.5,
+          "lines": {
+            "S4": [
+              {
+                "rank": 1,
+                "target": 0.041719983908110464,
+                "maximum": 0.03668853461201369
+              },
+              {
+                "rank": 2,
+                "target": 0.0467621578077168,
+                "maximum": 0.04434687953301051
+              },
+              {
+                "rank": 3,
+                "target": 0.02606982449149815,
+                "maximum": 0.022774665840284272
+              },
+              {
+                "rank": 4,
+                "target": 0.02274073739932735,
+                "maximum": 0.021612000611225916
+              },
+              {
+                "rank": 5,
+                "target": 0.032086105077647344,
+                "maximum": 0.02880273850880133
+              },
+              {
+                "rank": 6,
+                "target": 0.03886059421746324,
+                "maximum": 0.03344069476604447
+              },
+              {
+                "rank": 7,
+                "target": 0.02917242877194339,
+                "maximum": 0.027412622097527414
+              },
+              {
+                "rank": 8,
+                "target": 0.02917242877194339,
+                "maximum": 0.027412622097527414
+              },
+              {
+                "rank": 9,
+                "target": 0.023417342881015456,
+                "maximum": 0.02044933538216756
+              },
+              {
+                "rank": 10,
+                "target": 0.02978575758586314,
+                "maximum": 0.029270345532222734
+              }
+            ]
+          }
+        },
+        {
+          "arm": "main",
+          "scale": 1.0,
+          "lines": {
+            "S4": [
+              {
+                "rank": 4,
+                "target": 0.09435048738257304,
+                "maximum": 0.09188366521495099
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "by_truth": {
+    "physical": {
+      "H1": true,
+      "H2": true,
+      "relative_only": true
+    },
+    "shared": {
+      "H1": true,
+      "H2": true,
+      "relative_only": true
+    }
+  },
+  "H3": true
+}
